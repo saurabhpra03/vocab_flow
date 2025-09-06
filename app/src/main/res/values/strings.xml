@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">VocabFlow</string>
+    <string name="come_back_tomorrow_for_ten_more_words">Come back tomorrow for 10 more words!</string>
+    <string name="something_went_wrong_please_try_again_later">Something went wrong! Please try again later.</string>
+    <string name="word">Word</string>
+    <string name="gujarati">Gujarati</string>
+    <string name="base_form">Base Form (V1)</string>
+    <string name="past_simple">Past Simple (V2)</string>
+    <string name="past_participle">Past Participle (V3)</string>
+    <string name="present_participle">Present Participle (V4)</string>
+    <string name="verb_card">Verb Card</string>
+    <string name="verbs">Verbs</string>
+    <string name="search">Search</string>
+    <string name="no_data_found">No Data Found!</string>
+</resources>
